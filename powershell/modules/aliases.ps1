@@ -11,7 +11,7 @@ function reload {
     Write-Host ""
     Write-Host "PowerShell profile reloaded." -ForegroundColor Green
 }
-Set-Alias r reload
+Set-Alias -Name r -Value reload -Option AllScope -Force
 
 # --- Directory Shortcuts ---
 function desktop { Set-Location "$HOME\Desktop" }

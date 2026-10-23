@@ -539,7 +539,7 @@ function KeepAwake {
         [int]$Pixels = 1,
 
         # How often to move the cursor.
-        [int]$IntervalSeconds = 60
+        [int]$IntervalSeconds = 120
     )
 
     if (-not ('KeepAwake.Native' -as [type])) {
