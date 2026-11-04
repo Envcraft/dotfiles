@@ -86,6 +86,12 @@ function ss {
     Write-Host "Screenshot saved: $((Resolve-Path ".\$Name").Path)"
 }
 
+
+function Login {
+    Start-Process "chrome.exe" -ArgumentList "--incognito", "http://100.100.7.100/index.php"
+}
+
+
 function rnlog {
     <#
     .SYNOPSIS
