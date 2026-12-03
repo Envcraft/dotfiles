@@ -212,6 +212,10 @@
     fixup      = "!f() { git commit --fixup=$1; }; f"
     # Fast checkpoint commit tagged as 'WIP'
     wip        = "!git add . && git commit -m 'WIP'"
+    # Stage all, commit as 'chore: code push', and push current branch
+    cpush      = "!git add . && git commit -m 'chore: code push' && git push"
+    # Stage .gitignore, commit as 'config: update gitignore'
+    gi         = "!git add .gitignore && git commit -m 'config: update gitignore'"
 
     # --------------------------------------------------------------------------
     # 🌿 BRANCH MANAGEMENT & NAVIGATION
@@ -386,10 +390,9 @@
     open       = "!start $(git remote get-url origin)"
 
 [credential "https://github.com"]
-    helper = 
+    helper =
     helper = !'C:\\Program Files\\GitHub CLI\\gh.exe' auth git-credential
 
 [credential "https://gist.github.com"]
-    helper = 
+    helper =
     helper = !'C:\\Program Files\\GitHub CLI\\gh.exe' auth git-credential
-
